@@ -1,0 +1,31 @@
+# Ignore Python cache and virtual environments
+data/*.csv
+data/*.json
+data/*.zip
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore large data or model files (optional)
+data/raw/
+*.pkl
+*.joblib
+
+# Ignore temporary or system files
+.DS_Store
+Thumbs.db
+
+# Ignore VSCode or other IDE config
+.vscode/
+.idea/
+
+# Ignore environment files
+*.env
+
